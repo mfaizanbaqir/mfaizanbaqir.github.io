@@ -10,3 +10,5 @@ Allow: /assets/logos/
 Disallow: /.git/
 Disallow: /.github/
 Disallow: /node_modules/
+
+Sitemap: https://mfaizanbaqir.github.io/sitemap.xml
