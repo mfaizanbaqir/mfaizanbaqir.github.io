@@ -1,0 +1,328 @@
+{
+  "center": {
+    "name": "Muhammad Faizan Baqir",
+    "shortName": "M. F. Baqir",
+    "university": "Kyung Hee University",
+    "country": "South Korea",
+    "works": 16
+  },
+  "note": "Co-authorship network derived from the journal articles, conference papers and manuscripts under review listed on this website. Affiliations reflect the relevant publication records and may not be current appointments.",
+  "byAuthor": [
+    {
+      "name": "Jin-Gyun Kim",
+      "university": "Kyung Hee University",
+      "country": "South Korea",
+      "papers": 16
+    },
+    {
+      "name": "Danyyal S. Hussain",
+      "university": "Kyung Hee University",
+      "country": "South Korea",
+      "papers": 5
+    },
+    {
+      "name": "K. C. Park",
+      "university": "University of Colorado Boulder",
+      "country": "United States",
+      "papers": 4
+    },
+    {
+      "name": "Peter Persson",
+      "university": "Lund University",
+      "country": "Sweden",
+      "papers": 4
+    },
+    {
+      "name": "Linus Andersson",
+      "university": "Lund University",
+      "country": "Sweden",
+      "papers": 3
+    },
+    {
+      "name": "Khuong An Ung",
+      "university": "Lund University",
+      "country": "Sweden",
+      "papers": 2
+    },
+    {
+      "name": "Lars V. Andersen",
+      "university": "Aarhus University",
+      "country": "Denmark",
+      "papers": 2
+    },
+    {
+      "name": "Hyunwoo Baek",
+      "university": "Kyung Hee University",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "Dahye Son",
+      "university": "Kyung Hee University",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "José A. González",
+      "university": "University of Seville",
+      "country": "Spain",
+      "papers": 1
+    },
+    {
+      "name": "Sang-Joon Shin",
+      "university": "Seoul National University",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "S. H. Kang",
+      "university": "Sejong University",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "M. H. Hwang",
+      "university": "Seoul National University",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "J. H. Han",
+      "university": "KAIST",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "R. W. Hagos",
+      "university": "KAIST",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "S. C. Lee",
+      "university": "KAIST",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "Y. H. Park",
+      "university": "KAIST",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "H. J. Kim",
+      "university": "KAIST",
+      "country": "South Korea",
+      "papers": 1
+    },
+    {
+      "name": "K. K. Maute",
+      "university": "University of Colorado Boulder",
+      "country": "United States",
+      "papers": 1
+    },
+    {
+      "name": "C. A. Felippa",
+      "university": "University of Colorado Boulder",
+      "country": "United States",
+      "papers": 1
+    },
+    {
+      "name": "Vladimir Yotov",
+      "university": "University of Auckland",
+      "country": "New Zealand",
+      "papers": 1
+    },
+    {
+      "name": "Guglielmo S. Aglietti",
+      "university": "University of Auckland",
+      "country": "New Zealand",
+      "papers": 1
+    },
+    {
+      "name": "Annie Bohman",
+      "university": "Lund University",
+      "country": "Sweden",
+      "papers": 1
+    },
+    {
+      "name": "Fredrik Ljunggren",
+      "university": "Luleå University of Technology",
+      "country": "Sweden",
+      "papers": 1
+    },
+    {
+      "name": "S. Oh",
+      "university": "Kyung Hee University",
+      "country": "South Korea",
+      "papers": 1
+    }
+  ],
+  "byUniversity": [
+    {
+      "name": "Kyung Hee University",
+      "country": "South Korea",
+      "papers": 16,
+      "authors": [
+        "Jin-Gyun Kim",
+        "Danyyal S. Hussain",
+        "Hyunwoo Baek",
+        "Dahye Son",
+        "S. Oh"
+      ]
+    },
+    {
+      "name": "Lund University",
+      "country": "Sweden",
+      "papers": 4,
+      "authors": [
+        "Peter Persson",
+        "Linus Andersson",
+        "Khuong An Ung",
+        "Annie Bohman"
+      ]
+    },
+    {
+      "name": "University of Colorado Boulder",
+      "country": "United States",
+      "papers": 4,
+      "authors": [
+        "K. C. Park",
+        "K. K. Maute",
+        "C. A. Felippa"
+      ]
+    },
+    {
+      "name": "Aarhus University",
+      "country": "Denmark",
+      "papers": 2,
+      "authors": [
+        "Lars V. Andersen"
+      ]
+    },
+    {
+      "name": "KAIST",
+      "country": "South Korea",
+      "papers": 1,
+      "authors": [
+        "J. H. Han",
+        "R. W. Hagos",
+        "S. C. Lee",
+        "Y. H. Park",
+        "H. J. Kim"
+      ]
+    },
+    {
+      "name": "Seoul National University",
+      "country": "South Korea",
+      "papers": 1,
+      "authors": [
+        "Sang-Joon Shin",
+        "M. H. Hwang"
+      ]
+    },
+    {
+      "name": "Sejong University",
+      "country": "South Korea",
+      "papers": 1,
+      "authors": [
+        "S. H. Kang"
+      ]
+    },
+    {
+      "name": "University of Seville",
+      "country": "Spain",
+      "papers": 1,
+      "authors": [
+        "José A. González"
+      ]
+    },
+    {
+      "name": "University of Auckland",
+      "country": "New Zealand",
+      "papers": 1,
+      "authors": [
+        "Vladimir Yotov",
+        "Guglielmo S. Aglietti"
+      ]
+    },
+    {
+      "name": "Luleå University of Technology",
+      "country": "Sweden",
+      "papers": 1,
+      "authors": [
+        "Fredrik Ljunggren"
+      ]
+    }
+  ],
+  "byCountry": [
+    {
+      "name": "South Korea",
+      "country": "South Korea",
+      "papers": 16,
+      "authors": [
+        "Jin-Gyun Kim",
+        "Danyyal S. Hussain",
+        "Hyunwoo Baek",
+        "Dahye Son",
+        "Sang-Joon Shin",
+        "S. H. Kang",
+        "M. H. Hwang",
+        "J. H. Han",
+        "R. W. Hagos",
+        "S. C. Lee",
+        "Y. H. Park",
+        "H. J. Kim",
+        "S. Oh"
+      ]
+    },
+    {
+      "name": "Sweden",
+      "country": "Sweden",
+      "papers": 4,
+      "authors": [
+        "Peter Persson",
+        "Linus Andersson",
+        "Khuong An Ung",
+        "Annie Bohman",
+        "Fredrik Ljunggren"
+      ]
+    },
+    {
+      "name": "United States",
+      "country": "United States",
+      "papers": 4,
+      "authors": [
+        "K. C. Park",
+        "K. K. Maute",
+        "C. A. Felippa"
+      ]
+    },
+    {
+      "name": "Denmark",
+      "country": "Denmark",
+      "papers": 2,
+      "authors": [
+        "Lars V. Andersen"
+      ]
+    },
+    {
+      "name": "Spain",
+      "country": "Spain",
+      "papers": 1,
+      "authors": [
+        "José A. González"
+      ]
+    },
+    {
+      "name": "New Zealand",
+      "country": "New Zealand",
+      "papers": 1,
+      "authors": [
+        "Vladimir Yotov",
+        "Guglielmo S. Aglietti"
+      ]
+    }
+  ]
+}

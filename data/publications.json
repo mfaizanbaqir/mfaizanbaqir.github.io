@@ -1,0 +1,266 @@
+{
+  "self": "M. F. Baqir",
+  "journals": [
+    {
+      "id": "baqir2026reusable",
+      "title": "Reusable machine-learning substructure for efficient dynamic analysis of cross-laminated timber assemblies",
+      "authors": [
+        "M. F. Baqir",
+        "L. Andersson",
+        "A. Bohman",
+        "F. Ljunggren",
+        "J. G. Kim",
+        "P. Persson"
+      ],
+      "year": 2026,
+      "journal": "Computers & Structures",
+      "quartile": "Q1",
+      "volume": "333",
+      "pages": "108499",
+      "doi": "10.1016/j.compstruc.2026.108499",
+      "selected": true,
+      "summary": "A trained neural-network substructure that can be reused across timber-building assemblies, coupled to finite element models for fast vibration prediction."
+    },
+    {
+      "id": "baqir2026toward",
+      "title": "Toward data-driven dynamic substructuring in frequency domain",
+      "authors": [
+        "M. F. Baqir",
+        "H. Baek",
+        "D. Son",
+        "P. Persson",
+        "J. G. Kim"
+      ],
+      "year": 2026,
+      "journal": "AIAA Journal",
+      "quartile": "Q1",
+      "volume": "64(3)",
+      "pages": "1698-1712",
+      "doi": "10.2514/1.J065310",
+      "selected": true,
+      "summary": "A dual-assembly framework that couples finite element and machine-learned substructures through interface dynamic stiffness and effective forces."
+    },
+    {
+      "id": "baqir2025iterative",
+      "title": "An iterative dual Craig-Bampton method",
+      "authors": [
+        "M. F. Baqir",
+        "D. S. Hussain",
+        "J. G. Kim"
+      ],
+      "year": 2025,
+      "journal": "Mechanical Systems and Signal Processing",
+      "quartile": "Q1",
+      "volume": "241",
+      "pages": "113563",
+      "doi": "10.1016/j.ymssp.2025.113563",
+      "selected": true,
+      "award": "BK21 FOUR Outstanding Paper Award",
+      "summary": "Higher-order residual-flexibility corrections and Lagrange-multiplier condensation that raise reduced-model accuracy and numerical conditioning."
+    },
+    {
+      "id": "park2026solving",
+      "title": "Solving FEM models without assembly: Its promise and challenge",
+      "authors": [
+        "K. C. Park",
+        "J. A. González",
+        "S. J. Shin",
+        "S. H. Kang",
+        "M. H. Hwang",
+        "J. G. Kim",
+        "M. F. Baqir",
+        "J. H. Han",
+        "R. W. Hagos",
+        "S. C. Lee",
+        "Y. H. Park",
+        "H. J. Kim",
+        "K. K. Maute",
+        "C. A. Felippa"
+      ],
+      "year": 2026,
+      "journal": "Computer Methods in Applied Mechanics and Engineering",
+      "quartile": "Q1",
+      "volume": "450",
+      "pages": "118588",
+      "doi": "10.1016/j.cma.2025.118588"
+    },
+    {
+      "id": "kim2024method",
+      "title": "Method for reduced-order modeling with mode selection criterion",
+      "authors": [
+        "J. G. Kim",
+        "M. F. Baqir",
+        "K. C. Park"
+      ],
+      "year": 2024,
+      "journal": "AIAA Journal",
+      "quartile": "Q1",
+      "volume": "62(11)",
+      "pages": "4473-4485",
+      "doi": "10.2514/1.J064414"
+    }
+  ],
+  "under_review": [
+    {
+      "id": "hussain_jsv_review",
+      "title": "High-fidelity multiphysics mode synthesis of vibro-acoustic interaction with dynamic coupling enrichment",
+      "authors": [
+        "D. S. Hussain",
+        "M. F. Baqir",
+        "S. Oh",
+        "J. G. Kim"
+      ],
+      "journal": "Journal of Sound and Vibration",
+      "status": "In revision"
+    },
+    {
+      "id": "ung_jsv_review",
+      "title": "Higher-order frequency-based component mode synthesis for soil-structure interaction",
+      "authors": [
+        "K. A. Ung",
+        "L. Andersson",
+        "M. F. Baqir",
+        "J. G. Kim",
+        "L. V. Andersen",
+        "P. Persson"
+      ],
+      "journal": "Journal of Sound and Vibration",
+      "status": "In revision"
+    }
+  ],
+  "conferences": [
+    {
+      "id": "baqir2026ksme",
+      "title": "Physics-informed data-driven dynamic substructuring for transient analysis using free interface component mode synthesis",
+      "authors": [
+        "M. F. Baqir",
+        "V. Yotov",
+        "D. S. Hussain",
+        "J. G. Kim"
+      ],
+      "year": 2026,
+      "conference": "Korean Society of Mechanical Engineers Annual Conference (KSME 2026)",
+      "location": "Jeju, South Korea",
+      "date": "Nov 2026"
+    },
+    {
+      "id": "baqir2026isma",
+      "title": "Data-driven dynamic substructuring for hybrid physics-data modelling through interface learning",
+      "authors": [
+        "M. F. Baqir",
+        "J. G. Kim"
+      ],
+      "year": 2026,
+      "conference": "32nd International Conference on Noise and Vibration Engineering (ISMA 2026)",
+      "location": "Leuven, Belgium",
+      "date": "Sep 2026"
+    },
+    {
+      "id": "baqir2025apvc",
+      "title": "Data-driven dynamic substructuring for spacecraft applications",
+      "authors": [
+        "M. F. Baqir",
+        "V. Yotov",
+        "D. S. Hussain",
+        "G. S. Aglietti",
+        "J. G. Kim"
+      ],
+      "year": 2025,
+      "conference": "21st Asia-Pacific Vibration Conference (APVC 2025)",
+      "location": "Auckland, New Zealand",
+      "date": "Nov 2025"
+    },
+    {
+      "id": "baqir2025icsv",
+      "title": "Improving the performance of the dual Craig-Bampton method through an iterative scheme",
+      "authors": [
+        "M. F. Baqir",
+        "D. S. Hussain",
+        "J. G. Kim"
+      ],
+      "year": 2025,
+      "conference": "31st International Congress on Sound and Vibration (ICSV31)",
+      "location": "Incheon, South Korea",
+      "date": "Jul 2025"
+    },
+    {
+      "id": "ung2025icsv",
+      "title": "Prediction of train-induced vibrations in cross-laminated timber buildings using dynamic substructuring",
+      "authors": [
+        "K. A. Ung",
+        "L. Andersson",
+        "P. Persson",
+        "L. V. Andersen",
+        "J. G. Kim",
+        "M. F. Baqir"
+      ],
+      "year": 2025,
+      "conference": "31st International Congress on Sound and Vibration (ICSV31)",
+      "location": "Incheon, South Korea",
+      "date": "Jul 2025"
+    },
+    {
+      "id": "hussain2025compdyn",
+      "title": "A study of multiphysics mode synthesis for vibro-acoustic interaction with residual modal flexibility",
+      "authors": [
+        "D. S. Hussain",
+        "M. F. Baqir",
+        "J. G. Kim"
+      ],
+      "year": 2025,
+      "conference": "10th International Conference on Computational Methods in Structural Dynamics and Earthquake Engineering (COMPDYN 2025)",
+      "location": "Rhodes, Greece",
+      "date": "Jun 2025"
+    },
+    {
+      "id": "baqir2023ksme",
+      "title": "A component mode synthesis method with model accuracy criterion using a displacement-only partitioned approach",
+      "authors": [
+        "M. F. Baqir",
+        "J. G. Kim",
+        "K. C. Park"
+      ],
+      "year": 2023,
+      "conference": "Korean Society of Mechanical Engineers (KSME) Conference",
+      "location": "Incheon, South Korea",
+      "date": "Nov 2023"
+    },
+    {
+      "id": "baqir2023iciam",
+      "title": "A component mode synthesis method using a displacement-based partitioned approach",
+      "authors": [
+        "M. F. Baqir",
+        "J. G. Kim",
+        "K. C. Park"
+      ],
+      "year": 2023,
+      "conference": "10th International Congress on Industrial and Applied Mathematics (ICIAM 2023)",
+      "location": "Tokyo, Japan",
+      "date": "Aug 2023"
+    },
+    {
+      "id": "baqir2023compdyn",
+      "title": "Development of frequency-based substructuring combining a DNN-based surrogate model",
+      "authors": [
+        "M. F. Baqir",
+        "J. G. Kim"
+      ],
+      "year": 2023,
+      "conference": "9th International Conference on Computational Methods in Structural Dynamics and Earthquake Engineering (COMPDYN 2023)",
+      "location": "Athens, Greece",
+      "date": "Jun 2023"
+    },
+    {
+      "id": "baqir2022ksnve",
+      "title": "Combining DNN meta-model and FE model in dynamic substructuring",
+      "authors": [
+        "M. F. Baqir",
+        "J. G. Kim"
+      ],
+      "year": 2022,
+      "conference": "Korean Society for Noise and Vibration Engineering (KSNVE) Conference",
+      "location": "Jeju, South Korea",
+      "date": "Nov 2022"
+    }
+  ]
+}

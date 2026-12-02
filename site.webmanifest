@@ -1,0 +1,24 @@
+{
+  "name": "Muhammad Faizan Baqir Academic Portfolio",
+  "short_name": "M. F. Baqir",
+  "description": "Academic portfolio of Muhammad Faizan Baqir, a PhD candidate in Mechanical Engineering researching structural dynamics, reduced-order modelling, and data-driven engineering.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a1d35",
+  "icons": [
+    {
+      "src": "assets/images/meta/faizan-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/images/meta/faizan-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

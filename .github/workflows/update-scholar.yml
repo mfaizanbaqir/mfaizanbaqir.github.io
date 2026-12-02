@@ -1,0 +1,31 @@
+name: Update Google Scholar metrics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Fetch Scholar metrics
+        run: node scripts/update-scholar.mjs
+      - name: Commit updated metrics
+        run: |
+          if git diff --quiet -- data/scholar.json; then
+            echo "Scholar metrics are already current."
+            exit 0
+          fi
+          git config user.name "Muhammad Faizan Baqir"
+          git config user.email "faizanbaqir7@gmail.com"
+          git add data/scholar.json
+          git commit -m "Update Google Scholar metrics"
+          git push

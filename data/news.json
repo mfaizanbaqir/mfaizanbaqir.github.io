@@ -1,0 +1,85 @@
+[
+  {
+    "date": "2026-11",
+    "type": "Publication",
+    "title": "Computers & Structures article on reusable ML substructures",
+    "summary": "Reusable machine-learning substructure for efficient dynamic analysis of cross-laminated timber assemblies, Computers and Structures 333, 108499 (published online November 2026). Outcome of the Lund University collaboration.",
+    "link": "https://doi.org/10.1016/j.compstruc.2026.108499"
+  },
+  {
+    "date": "2026-11",
+    "type": "Conference",
+    "title": "Physics-informed transient substructuring presented at KSME 2026",
+    "summary": "Extends data-driven dynamic substructuring from frequency-response to transient analysis: a network learns a free-interface component mode synthesis model of the varying component, with Procrustes-aligned mode shapes and a modal-receptance physics loss. With V. Yotov (University of Auckland), D. S. Hussain and J. G. Kim."
+  },
+  {
+    "date": "2026-03",
+    "type": "Research visit",
+    "title": "Completed visiting PhD research at the University of Auckland",
+    "summary": "Hybrid substructuring for spacecraft dynamics at Te Pūnaha Ātea – Space Institute, validated with vibration experiments on representative satellite structures."
+  },
+  {
+    "date": "2026-02",
+    "type": "Award",
+    "title": "BK21 FOUR Outstanding Paper Award",
+    "summary": "Kyung Hee University recognised “An iterative dual Craig–Bampton method” (Mechanical Systems and Signal Processing, 2025)."
+  },
+  {
+    "date": "2025-12",
+    "type": "Publication",
+    "title": "AIAA Journal article on frequency-domain data-driven substructuring",
+    "summary": "Toward data-driven dynamic substructuring in frequency domain, AIAA Journal 64(3), 1698–1712. Published online 23 December 2025; March 2026 issue.",
+    "link": "https://doi.org/10.2514/1.J065310"
+  },
+  {
+    "date": "2025-12",
+    "type": "Publication",
+    "title": "CMAME article on solving finite element models without assembly",
+    "summary": "Solving FEM models without assembly: its promise and challenge, Computer Methods in Applied Mechanics and Engineering 450, 118588. Co-authored with K. C. Park, C. A. Felippa and colleagues. Published online December 2025; March 2026 volume.",
+    "link": "https://doi.org/10.1016/j.cma.2025.118588"
+  },
+  {
+    "date": "2025-11",
+    "type": "Publication",
+    "title": "Iterative dual Craig–Bampton method published in MSSP",
+    "summary": "Mechanical Systems and Signal Processing 241, 113563. Published online November 2025; December 2025 volume.",
+    "link": "https://doi.org/10.1016/j.ymssp.2025.113563"
+  },
+  {
+    "date": "2025-11",
+    "type": "Conference",
+    "title": "Spacecraft substructuring presented at APVC 2025, Auckland",
+    "summary": "First-author work with V. Yotov, D. S. Hussain, G. S. Aglietti and J. G. Kim."
+  },
+  {
+    "date": "2025-07",
+    "type": "Conference",
+    "title": "Iterative dual Craig–Bampton scheme presented at ICSV31, Incheon",
+    "summary": "31st International Congress on Sound and Vibration."
+  },
+  {
+    "date": "2024-08",
+    "type": "Publication",
+    "title": "AIAA Journal article on mode selection for reduced-order models",
+    "summary": "Method for reduced-order modeling with mode selection criterion, AIAA Journal 62(11), 4473–4485. Published online 5 August 2024; November 2024 issue.",
+    "link": "https://doi.org/10.2514/1.J064414"
+  },
+  {
+    "date": "2024-06",
+    "type": "Research visit",
+    "title": "Guest doctoral research at Lund University",
+    "summary": "Reusable machine-learning substructures for cross-laminated timber buildings, and higher-order CMS for soil–structure interaction."
+  },
+  {
+    "date": "2023-08",
+    "type": "Conference",
+    "title": "Displacement-based CMS presented at ICIAM 2023, Tokyo",
+    "summary": "10th International Congress on Industrial and Applied Mathematics."
+  },
+  {
+    "date": "2023-06",
+    "type": "Conference",
+    "title": "DNN-based substructuring presented at COMPDYN 2023, Athens",
+    "summary": "Frequency-based substructuring combined with a DNN surrogate model."
+  }
+]

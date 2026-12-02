@@ -1,0 +1,9 @@
+# Private source documents (thesis, papers, slides) are kept outside this folder,
+# in "../Private documents". Never publish them with the site.
+*.pptx
+*.docx
+Thesis*.pdf
+*Paper*.pdf
+CV_*.pdf
+.tmp/
+__pycache__/
