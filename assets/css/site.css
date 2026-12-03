@@ -1941,3 +1941,9 @@ canvas.pos-ill {
   .journey { overflow-x: clip; }
   .dp-btn b { white-space: normal; font-size: 0.88rem; line-height: 1.2; }
 }
+
+/* education section: the two cards sit directly under the heading */
+.edu-grid { margin-top: 0; }
+/* eight menu links: keep the name on one line, and show only the logo where space is tight */
+.brand-name { white-space: nowrap; }
+@media (min-width: 901px) and (max-width: 1140px) { .brand-name { display: none; } }
